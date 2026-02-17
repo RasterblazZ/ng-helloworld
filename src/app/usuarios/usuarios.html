@@ -1,0 +1,15 @@
+<h1>{{nombre}}</h1>
+
+<button (click)="saludar()">Saludar</button>
+
+<ul>
+    <li *ngFor="let usuario of usuarios">{{usuario}}</li>
+</ul>
+
+@for (item of usuarios; track $index) {
+    <li>{{item}}</li>
+}
+
+@if (nombre == "Alessandro") {
+    <p>Hola usuario maestro {{nombre}}</p>
+}
